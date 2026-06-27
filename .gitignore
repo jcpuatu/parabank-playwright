@@ -1,0 +1,9 @@
+node_modules/
+playwright-report/
+test-results/
+.env
+
+# Local-only files
+CLAUDE.md
+playwright-study-guide.html
+.claude/
